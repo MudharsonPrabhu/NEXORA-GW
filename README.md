@@ -1,6 +1,6 @@
 # Nexora - AI-Powered Gig Worker Insurance Platform
 
-![Nexora Banner](https://via.placeholder.com/1200x400?text=Nexora%20-Next%20Generation%20Insurance)
+![Nexora Banner](./nexora_banner.png)
 
 ## Overview
 
